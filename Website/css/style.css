@@ -1,0 +1,137 @@
+/*Regole per header e footer*/
+header, body > footer{
+    background-color: #002349;
+}
+
+/*Regole per gestire la barra di navigazione fissa*/
+body > .sticky-top {
+    z-index: 1030;
+}
+
+/*classe pulsanti blu*/
+.btn-blu {
+    --bs-btn-color: white;
+    --bs-btn-bg: #002349;
+    --bs-btn-border-color: #35393C;
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: #00428a;
+    --bs-btn-hover-border-color: #0061ca;
+    --bs-btn-active-color: white;
+    --bs-btn-active-bg: #00428a;
+    --bs-btn-active-border-color: #0061ca;
+}
+
+/*classe pulsanti rossi*/
+.btn-rosso {
+    --bs-btn-color: white;
+    --bs-btn-bg: #C92222;
+    --bs-btn-border-color: #C92222;
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: #991a1a;
+    --bs-btn-hover-border-color: #991a1a;
+    --bs-btn-active-color: #F8F9FA;
+    --bs-btn-active-bg: #991a1a;
+    --bs-btn-active-border-color: #991a1a;
+}
+
+/*classe pulsanti verdi*/
+.btn-verde {
+    --bs-btn-color: white;
+    --bs-btn-bg: #11A62E;
+    --bs-btn-border-color: #11A62E;
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: #0c7420;
+    --bs-btn-hover-border-color: #0c7420;
+    --bs-btn-active-color: #F8F9FA;
+    --bs-btn-active-bg: #0c7420;
+    --bs-btn-active-border-color: #0c7420;
+}
+
+/*Personalizzazione nav-link*/
+.nav-blu {
+    --bs-nav-link-color: white;
+    --bs-nav-link-hover-color: white;
+    --bs-nav-pills-link-active-color: white;
+    --bs-nav-pills-link-active-bg: #00428a;
+}
+
+.nav-blu .nav-link {
+    background-color: #002349;
+    border: 1px solid #35393C;
+}
+
+.nav-blu .nav-link:hover {
+    background-color: #00428a;
+    border-color: #0061ca;
+}
+
+.nav-blu .nav-link:focus {
+    background-color: #00428a;
+    border-color: #0061ca;
+}
+
+.nav-blu .nav-link.active {
+    background-color: #00428a;
+    border-color: #0061ca;
+}
+
+/*classe pulsanti prugna*/
+.btn-prugna {
+    --bs-btn-color: white;
+    --bs-btn-bg: #4F0341;
+    --bs-btn-border-color: #35393C;
+    --bs-btn-hover-color: white;
+    --bs-btn-hover-bg: #71045d;
+    --bs-btn-hover-border-color: #9a067e;
+    --bs-btn-active-color: white;
+    --bs-btn-active-bg: #71045d;
+    --bs-btn-active-border-color: #9a067e;
+}
+
+/*classe pulsante logout*/
+.btn-exit {
+    --bs-btn-color: black;
+    --bs-btn-bg: #F8F9FA;
+    --bs-btn-border-color: #35393C;
+    --bs-btn-hover-color: #F8F9FA;
+    --bs-btn-hover-bg: #C92222;
+    --bs-btn-hover-border-color: #C92222;
+    --bs-btn-active-color: #F8F9FA;
+    --bs-btn-active-bg: #C92222;
+    --bs-btn-active-border-color: #C92222;
+}
+
+/*Regola per gestire l'anteprima del post*/
+.anteprima-post {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.nav-pills .nav-link{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    min-height: 70px;
+}
+
+/* Regole per assicurarsi che il footer, anche con pagina semi vuota, rimanga agganciato al fondo pagina*/
+html, body{
+    height: 100%;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', sans-serif;
+}
+
+.form-control.is-invalid {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, 0.25) !important;
+}
+
+main {
+    flex: 1;
+}
